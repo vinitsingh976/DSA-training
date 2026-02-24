@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "reversearray",
+      "request": "launch",
+      "mainClass": "reversearray",
+      "projectName": "DSA_582bb57c"
+    },
+    {
+      "type": "java",
       "name": "Solution",
       "request": "launch",
       "mainClass": "Solution",
